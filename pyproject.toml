@@ -1,6 +1,6 @@
 [project]
 name = "llm-scrapingrabbit"
-version = "0.1.0"
+version = "0.1.1"
 description = "ScrapingRabbit for LLM: load YouTube, TikTok and X transcripts as fragments, give models 31 web data tools (social profiles, Amazon and Walmart products, Google results, SEO data) and call any endpoint from the command line."
 readme = "README.md"
 authors = [{ name = "ScrapingRabbit" }]

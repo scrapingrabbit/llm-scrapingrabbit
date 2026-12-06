@@ -3,7 +3,7 @@
 [ScrapingRabbit](https://scrapingrabbit.com) for Simon Willison's [LLM](https://llm.datasette.io) command-line tool:
 
 - **Fragments**: load a YouTube, TikTok or X video transcript straight into a prompt.
-- **Tools**: 31 `scrapingrabbit_*` tools a model can call. They cover video transcripts, YouTube comments and channels, Instagram, TikTok and Snapchat profiles, Amazon and Walmart products, Google News, Maps, Trends and autocomplete, App Store, SEO data and email verification.
+- **Tools**: 46 `scrapingrabbit_*` tools a model can call. They cover video transcripts, YouTube comments and channels, Instagram, TikTok and Snapchat profiles, Amazon and Walmart products, Google News, Maps (businesses, places, reviews, photos), Trends and autocomplete, Google Flights, Hotels, Patents, Scholar, Finance, Ads Transparency and Play Store, App Store, SEO data and email verification.
 - **Command**: `llm scrapingrabbit ENDPOINT key=value` prints any endpoint's JSON.
 
 ## Install
