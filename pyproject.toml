@@ -1,0 +1,44 @@
+[project]
+name = "llm-scrapingrabbit"
+version = "0.1.0"
+description = "ScrapingRabbit for LLM: load YouTube, TikTok and X transcripts as fragments, give models 31 web data tools (social profiles, Amazon and Walmart products, Google results, SEO data) and call any endpoint from the command line."
+readme = "README.md"
+authors = [{ name = "ScrapingRabbit" }]
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+keywords = ["llm", "llm-plugin", "fragments", "tools", "web-data", "youtube-transcript", "tiktok", "instagram", "amazon", "serp", "scrapingrabbit"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+    "llm>=0.26",
+    "scrapingrabbit>=0.2.0,<1.0.0",
+]
+
+[project.optional-dependencies]
+test = ["pytest", "llm-echo>=0.3"]
+
+[project.entry-points.llm]
+scrapingrabbit = "llm_scrapingrabbit"
+
+[project.urls]
+Homepage = "https://scrapingrabbit.com"
+Documentation = "https://github.com/scrapingrabbit/llm-scrapingrabbit#readme"
+Repository = "https://github.com/scrapingrabbit/llm-scrapingrabbit"
+Issues = "https://github.com/scrapingrabbit/llm-scrapingrabbit/issues"
+"API reference" = "https://scrapingrabbit.com/docs"
+
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+py-modules = ["llm_scrapingrabbit"]
