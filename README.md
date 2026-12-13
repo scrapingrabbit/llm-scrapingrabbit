@@ -13,7 +13,7 @@ llm install llm-scrapingrabbit
 llm keys set scrapingrabbit
 ```
 
-Get a key at [scrapingrabbit.com/login](https://scrapingrabbit.com/login) (100 free credits, no card). `SCRAPINGRABBIT_API_KEY` works too.
+Get a key at [scrapingrabbit.com/login](https://scrapingrabbit.com/login) (1,000 free credits, no card). `SCRAPINGRABBIT_API_KEY` works too.
 
 ## Fragments
 
@@ -23,7 +23,7 @@ llm -f sr-tiktok:https://www.tiktok.com/@nasa/video/7360000000000000000 "What is
 llm -f sr-x:https://x.com/NASA/status/1800000000000000000 "Quote the key claim"
 ```
 
-Each fragment costs 1 credit when the video has a transcript. Videos without captions fail, and failures are free. LLM caches fragments, so asking more questions about the same video doesn't call the API again.
+Each fragment is charged only when the video has a transcript (see [scrapingrabbit.com/pricing](https://scrapingrabbit.com/pricing) for credits per call). Videos without captions fail, and failures are free. LLM caches fragments, so asking more questions about the same video doesn't call the API again.
 
 ## Tools
 
