@@ -3,7 +3,7 @@
 [ScrapingRabbit](https://scrapingrabbit.com) for Simon Willison's [LLM](https://llm.datasette.io) command-line tool:
 
 - **Fragments**: load a YouTube, TikTok or X video transcript straight into a prompt.
-- **Tools**: 64 `scrapingrabbit_*` tools a model can call. They cover video transcripts, YouTube search, comments and replies, channels and their videos, playlists and posts, hashtags, trending Shorts, frames, dislikes and sponsor segments, Instagram, TikTok and Snapchat profiles, Amazon and Walmart products, Amazon offers, Walmart product details and reviews, Google News, Maps (businesses, places, reviews, photos), Trends and autocomplete, Google Flights, Hotels, Patents, Scholar, Finance, Ads Transparency and Play Store, App Store search, apps and reviews, SEO data and email verification.
+- **Tools**: one `scrapingrabbit_*` tool per API endpoint, for a model to call (144 with the current `scrapingrabbit` client, 0.4.0). They include video transcripts, YouTube search, comments and replies, channels and their videos, playlists and posts, hashtags, trending Shorts, frames, dislikes and sponsor segments, Instagram, TikTok and Snapchat profiles, Amazon and Walmart products, Amazon offers, Walmart product details and reviews, Google News, Maps (businesses, places, reviews, photos), Trends and autocomplete, Google Flights, Hotels, Patents, Scholar, Finance, Ads Transparency and Play Store, App Store search, apps and reviews, SEO data and email verification.
 - **Command**: `llm scrapingrabbit ENDPOINT key=value` prints any endpoint's JSON.
 
 ## Install
@@ -23,7 +23,7 @@ llm -f sr-tiktok:https://www.tiktok.com/@nasa/video/7360000000000000000 "What is
 llm -f sr-x:https://x.com/NASA/status/1800000000000000000 "Quote the key claim"
 ```
 
-Each fragment is charged only when the video has a transcript (see [scrapingrabbit.com/pricing](https://scrapingrabbit.com/pricing) for credits per call). Videos without captions fail, and failures are free. LLM caches fragments, so asking more questions about the same video doesn't call the API again.
+Each fragment is charged only when the video has a transcript (see [scrapingrabbit.com/pricing](https://scrapingrabbit.com/pricing) for credits per call). Videos without captions fail, and failures are free. Every new prompt with `-f sr-...` fetches the transcript again and is charged again. To ask more questions about the same video, continue the conversation with `llm -c "your next question"`, which does not call the API.
 
 ## Tools
 
